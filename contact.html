@@ -3,50 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Kami</title>
+    <title>Informasi Pesan</title>
     <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="informasi.css">
 </head>
 <body>
     <nav class="navbar">
-        <a href="index.html">Home</a>
+        <a href="home.html">Home</a>
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
     </nav>
 
     <main class="content">
-        <h1>Contact Kami</h1>
-        <p class="intro">Kami bekerja sama untuk menciptakan solusi inovatif.</p>
+        <h1>Contact kami</h1>
+        <p class="intro">Hubungi kami dan bawa ide Anda ke level yang lebih tinggi dengan website yang modern, profesional, dan optimal.</p>
 
-        <form id="contact-we">
-            <div class="form-group">
-                <label for="nama">Nama Lengkap</label>
-                <input id="nama" name="nama" type="text"
-                       placeholder="Masukkan nama lengkap" required>
-            </div>
+        <section class="kartu">
+            <dl>
+                <div><dt>Telepon / WhatsApp</dt><dd><a href="https://wa.me/62876543321134">0876543321134</a></dd></div>
+                <div><dt>Email</dt><dd><a href="mailto:elmihusain@gmail.com">elmihusain@gmail.com rasyaardian@gmail.com fridatania@gmail.com</a></dd></div>
+                <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/portofolioku/">@portofolioku</a></dd></div>
+            </dl>
+        </section>
 
-            <div class="form-group">
-                <label for="email">Email</label>
-                <input id="email" name="email" type="email"
-                       placeholder="contoh@gmail.com" required>
-            </div>
+        <p class="intro" id="keterangan" style="margin-top: 40px;">Berikut adalah informasi yang Anda masukkan.</p>
 
-            <div class="form-group">
-                <label for="nomor-whatsapp">Nomor WhatsApp</label>
-                <input id="nomor-whatsapp" name="whatsapp" type="tel"
-                       placeholder="Contoh: 081234567890" required>
-            </div>
-
-            <div class="form-group">
-                <label for="pesan">Pesan</label>
-                <textarea id="pesan" name="pesan" rows="4"
-                          placeholder="Tulis pesan Anda di sini..." required></textarea>
-            </div>
-
-            <p id="status-form" aria-live="polite"></p>
-            <button type="submit">Kirim</button>
-        </form>
+        <section class="kartu">
+            <dl id="daftar-data" hidden>
+                <div><dt>Nama Lengkap</dt><dd id="hasil-nama"></dd></div>
+                <div><dt>Email</dt><dd id="hasil-email"></dd></div>
+                <div><dt>Nomor WhatsApp</dt><dd id="hasil-whatsapp"></dd></div>
+                <div><dt>Pesan</dt><dd id="hasil-pesan"></dd></div>
+            </dl>
+            <a class="tombol" href="contact.html">Kembali ke Formulir</a>
+        </section>
     </main>
 
-    <script src="contact.js"></script>
+    <script src="informasi.js"></script>
 </body>
 </html>
