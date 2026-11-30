@@ -17,84 +17,86 @@
         <h1>Contact Kami</h1>
         <p class="intro">Kami bekerja sama untuk menciptakan solusi inovatif.</p>
 
-        <form id="contact-we">
-            <div class="form-group">
-                <label for="nama">Nama Lengkap</label>
-                <input id="nama" name="nama" type="text"
-                       placeholder="Masukkan nama lengkap" required>
-            </div>
+        <div class="contact-wrapper">
+            <section class="contact-info">
+                <h2 class="info-title"><span>Get</span> in touch!</h2>
+                <h3 class="info-subtitle">Our Detail Contact</h3>
+                <p class="info-desc">
+                    Hubungi tim marketing kami dan bawa bisnis Anda ke level yang lebih tinggi dengan website yang modern, profesional dan optimal.
+                </p>
 
-            <div class="form-group">
-                <label for="email">Email</label>
-                <input id="email" name="email" type="email"
-                       placeholder="contoh@gmail.com" required>
-            </div>
+                <div class="accent-bar"></div>
 
-            <div class="form-group">
-                <label for="nomor-whatsapp">Nomor WhatsApp</label>
-                <input id="nomor-whatsapp" name="whatsapp" type="tel"
-                       placeholder="Contoh: 081234567890" required>
-            </div>
+                <div class="info-list">
+                    <div class="info-item">
+                        <div class="icon-circle">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <span class="info-label">Get in touch</span>
+                            <span class="info-value">+62 812 3456 7890</span>
+                        </div>
+                    </div>
 
-            <div class="form-group">
-                <label for="pesan">Pesan</label>
-                <textarea id="pesan" name="pesan" rows="4"
-                          placeholder="Tulis pesan Anda di sini..." required></textarea>
-            </div>
+                    <div class="info-item">
+                        <div class="icon-circle">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <span class="info-label">Email Support</span>
+                            <span class="info-value">PT Merata Desain Nusantara@company.id</span>
+                        </div>
+                    </div>
 
-            <p id="status-form" aria-live="polite"></p>
-            <button type="submit">Kirim</button>
-        </form>
+                    <div class="info-item">
+                        <div class="icon-circle">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <span class="info-label">Find Us On</span>
+                            <span class="info-value">Our Social Media</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <form id="contact-we">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input id="nama" name="nama" type="text"
+                           placeholder="Masukkan nama lengkap" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email"
+                           placeholder="contoh@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="nomor-whatsapp">Nomor WhatsApp</label>
+                    <input id="nomor-whatsapp" name="whatsapp" type="tel"
+                           placeholder="Contoh: 081234567890" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="pesan">Pesan</label>
+                    <textarea id="pesan" name="pesan" rows="4"
+                              placeholder="Tulis pesan Anda di sini..." required></textarea>
+                </div>
+
+                <p id="status-form" aria-live="polite"></p>
+                <button type="submit">Kirim</button>
+            </form>
+        </div>
     </main>
 
     <script src="contact.js"></script>
-</body>
-</html>
-
-
-
-
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Informasi Pesan</title>
-    <link rel="stylesheet" href="contact.css">
-    <link rel="stylesheet" href="informasi.css">
-</head>
-<body>
-    <nav class="navbar">
-        <a href="home.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-
-    <main class="content">
-        <h1>Contact kami</h1>
-        <p class="intro">Hubungi kami dan bawa ide Anda ke level yang lebih tinggi dengan website yang modern, profesional, dan optimal.</p>
-
-        <section class="kartu">
-            <dl>
-                <div><dt>Telepon / WhatsApp</dt><dd><a href="https://wa.me/62876543321134">0876543321134</a></dd></div>
-                <div><dt>Email</dt><dd><a href="mailto:elmihusain@gmail.com">elmihusain@gmail.com rasyaardian@gmail.com fridatania@gmail.com</a></dd></div>
-                <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/portofolioku/">@portofolioku</a></dd></div>
-            </dl>
-        </section>
-
-        <p class="intro" id="keterangan" style="margin-top: 40px;">Berikut adalah informasi yang Anda masukkan.</p>
-
-        <section class="kartu">
-            <dl id="daftar-data" hidden>
-                <div><dt>Nama Lengkap</dt><dd id="hasil-nama"></dd></div>
-                <div><dt>Email</dt><dd id="hasil-email"></dd></div>
-                <div><dt>Nomor WhatsApp</dt><dd id="hasil-whatsapp"></dd></div>
-                <div><dt>Pesan</dt><dd id="hasil-pesan"></dd></div>
-            </dl>
-            <a class="tombol" href="contact.html">Kembali ke Formulir</a>
-        </section>
-    </main>
-
-    <script src="informasi.js"></script>
 </body>
 </html>
