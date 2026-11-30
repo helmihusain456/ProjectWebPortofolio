@@ -110,3 +110,26 @@ formContact.addEventListener("submit", function (event) {
     halamanHasil.document.close();
     formContact.reset();
 });
+
+
+
+
+
+
+let data = null;
+try {
+    data = JSON.parse(sessionStorage.getItem("dataPesan"));
+} catch (error) {
+    data = null;
+}
+
+if (data) {
+    // textContent menampilkan input sebagai teks biasa, bukan HTML
+    ["nama", "email", "whatsapp", "pesan"].forEach(function (kunci) {
+        document.getElementById("hasil-" + kunci).textContent = data[kunci];
+    });
+    document.getElementById("daftar-data").hidden = false;
+} else {
+    document.getElementById("keterangan").textContent =
+        "Belum ada data. Silakan isi formulir terlebih dahulu.";
+}
