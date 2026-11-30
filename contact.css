@@ -46,7 +46,6 @@ a {
   border-radius: 8px;
 }
 
-
 .navbar {
   position: sticky;
   top: 0;
@@ -74,9 +73,8 @@ a {
   border-bottom-color: var(--accent-light);
 }
 
-
-body > div {
-  max-width: 640px;
+.content {
+  max-width: 1080px;
   margin: 0 auto;
   padding: 72px 24px 96px;
 }
@@ -93,14 +91,111 @@ h1 {
   color: transparent;
 }
 
-body > div > p {
-  margin: 0 0 40px;
+.intro {
+  margin: 0 0 48px;
   text-align: center;
   font-size: 0.95rem;
   color: var(--text-muted);
 }
 
+/* Grid 2 Kolom untuk Info Kontak & Form */
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 40px;
+  align-items: start;
+}
 
+/* Kartu Get in touch! */
+.contact-info {
+  padding: 36px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.info-title {
+  margin: 0 0 10px;
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--text);
+}
+
+.info-title span {
+  color: var(--accent-light);
+}
+
+.info-subtitle {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--accent-light);
+}
+
+.info-desc {
+  margin: 0 0 24px;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.accent-bar {
+  width: 56px;
+  height: 4px;
+  background: var(--accent);
+  border-radius: 2px;
+  margin-bottom: 28px;
+}
+
+.info-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.info-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.icon-circle {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(31, 107, 255, 0.35);
+}
+
+.info-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-label {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.info-value {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* Formulir Kontak */
 form {
   display: flex;
   flex-direction: column;
@@ -159,7 +254,6 @@ textarea:focus {
   box-shadow: 0 0 0 3px rgba(79, 139, 255, 0.25);
 }
 
-
 button {
   margin-top: 8px;
   padding: 12px 26px;
@@ -179,6 +273,22 @@ button:hover {
   border-color: var(--accent-light);
 }
 
+#status-form {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+#status-form.error {
+  color: #ff8585;
+}
+
+/* Responsif Tablet & Mobile */
+@media (max-width: 860px) {
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
 
 @media (max-width: 520px) {
   .navbar {
@@ -187,10 +297,11 @@ button:hover {
     flex-wrap: wrap;
   }
 
-  body > div {
+  .content {
     padding: 48px 16px 64px;
   }
 
+  .contact-info,
   form {
     padding: 24px 20px;
   }
@@ -204,79 +315,4 @@ button:hover {
   * {
     transition: none !important;
   }
-}
-
-
-.content {
-  max-width: 640px;
-  margin: 0 auto;
-  padding: 72px 24px 96px;
-}
-
-.intro {
-  margin: 0 0 40px;
-  text-align: center;
-  color: var(--text-muted);
-}
-
-#status-form {
-  margin: 0;
-  font-size: 0.9rem;
-}
-
-#status-form.error {
-  color: #ff8585;
-}
-
-@media (max-width: 520px) {
-  .content {
-    padding: 48px 16px 64px;
-  }
-}
-
-
-
-.kartu {
-  padding: 36px;
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
-}
-
-dl { margin: 0 0 24px; }
-
-dl > div {
-  margin-bottom: 14px;
-  padding: 14px 16px;
-  background: var(--bg-deep);
-  border: 1px solid var(--line);
-  border-radius: 6px;
-}
-
-dt {
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--accent-light);
-}
-
-dd {
-  margin: 4px 0 0;
-  overflow-wrap: anywhere;
-  white-space: pre-wrap;
-}
-
-.tombol {
-  display: block;
-  padding: 12px 26px;
-  text-align: center;
-  font-weight: 600;
-  background: var(--accent);
-  border-radius: 6px;
-}
-
-.tombol:hover { background: var(--accent-light); }
-
-@media (max-width: 520px) {
-  .kartu { padding: 24px 20px; }
 }
